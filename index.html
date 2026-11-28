@@ -9,7 +9,7 @@
 
     <meta
         name="description"
-        content="Explore the portfolio of Vyakaranam Venkata Naga Sai Sri Krishna, a software engineering student interested in Java, Python, Spring Boot, Flutter, AI and web development."
+        content="Official portfolio of Vyakaranam Venkata Naga Sai Sri Krishna, an engineering student and aspiring software developer exploring Java, Python, Spring Boot, Flutter, AI and web development."
     />
 
     <meta name="robots" content="index, follow" />
@@ -24,7 +24,7 @@
     <meta property="og:title" content="Vyakaranam Venkata Naga Sai Sri Krishna | Portfolio" />
     <meta
         property="og:description"
-        content="Explore my software development journey, technical skills and professional portfolio."
+        content="Engineering student and aspiring software developer. Explore my technical interests, skills and professional profiles."
     />
     <meta
         property="og:url"
@@ -39,7 +39,7 @@
     />
     <meta
         name="twitter:description"
-        content="Explore my software development journey and professional portfolio."
+        content="Engineering student and aspiring software developer. Explore my skills and professional profiles."
     />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,44 +50,60 @@
         rel="stylesheet"
     />
 
+    <meta name="theme-color" content="#ffffff" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vyakaranam Venkata Naga Sai Sri Krishna",
+      "alternateName": "Sai Sri Krishna",
+      "url": "https://nagasai-wq.github.io/portfolio/",
+      "sameAs": [
+        "https://github.com/Sai-Sri-Krishna",
+        "https://www.linkedin.com/in/vvnsskrishna/"
+      ],
+      "jobTitle": "Engineering Student and Aspiring Software Developer",
+      "knowsAbout": [
+        "Java",
+        "Python",
+        "Spring Boot",
+        "Flutter",
+        "JavaScript",
+        "PostgreSQL",
+        "Artificial Intelligence",
+        "Software Development"
+      ]
+    }
+    </script>
+
     <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
   <main class="page">
-    <section class="hero" aria-label="Portfolio launch countdown">
+    <section class="hero" aria-labelledby="intro-title">
       <div class="hero-left">
-        <h1 class="coming-soon-title">COMING SOON</h1>
-
-        <div class="countdown" id="countdown" role="timer" aria-live="polite">
-          <div class="time-unit">
-            <span class="time-label">Days</span>
-            <span class="time-value" id="days">00</span>
-          </div>
-
-          <span class="time-colon" aria-hidden="true">:</span>
-
-          <div class="time-unit">
-            <span class="time-label">Hours</span>
-            <span class="time-value" id="hours">00</span>
-          </div>
-
-          <span class="time-colon" aria-hidden="true">:</span>
-
-          <div class="time-unit">
-            <span class="time-label">Minutes</span>
-            <span class="time-value" id="minutes">00</span>
-          </div>
-
-          <span class="time-colon" aria-hidden="true">:</span>
-
-          <div class="time-unit">
-            <span class="time-label">Seconds</span>
-            <span class="time-value" id="seconds">00</span>
-          </div>
-        </div>
-
-        <p class="launch-status" id="launch-status" hidden>Portfolio is now live!</p>
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+        <h1 class="hero-title" id="intro-title">
+          Vyakaranam Venkata Naga Sai Sri Krishna
+        </h1>
+        <p class="hero-role">Engineering Student <span aria-hidden="true">·</span> Aspiring Software Developer</p>
+        <p class="hero-description">
+          I enjoy learning how software works and turning ideas into useful digital experiences.
+          My current technical interests include Java, Python, Spring Boot, Flutter,
+          artificial intelligence and web development.
+        </p>
+        <nav class="profile-links" aria-label="Professional profiles">
+          <a class="profile-link profile-link-primary"
+             href="https://github.com/Sai-Sri-Krishna"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Visit Sai Sri Krishna on GitHub">GitHub</a>
+          <a class="profile-link"
+             href="https://www.linkedin.com/in/vvnsskrishna/"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Connect with Sai Sri Krishna on LinkedIn">LinkedIn</a>
+        </nav>
       </div>
 
       <div class="hero-right" aria-hidden="true">
@@ -187,7 +203,24 @@
       </div>
     </section>
 
-    <footer class="tech-strip" aria-label="Core Technologies">
+    <section class="about-section" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Learning, building and growing</h2>
+      </div>
+      <p class="about-copy">
+        I am an engineering student developing my foundations in programming and software
+        engineering. I am interested in building practical applications, understanding
+        backend systems and exploring how AI can support useful products.
+      </p>
+      <p class="about-copy">
+        This website is my professional home on the web. I will continue updating it with
+        my learning journey, selected work and experience as they develop.
+      </p>
+    </section>
+
+    <section class="tech-strip" aria-labelledby="technology-title">
+      <h2 class="visually-hidden" id="technology-title">Technologies I am exploring</h2>
       <div class="tech-list">
         <!-- Java -->
         <div class="tech-item" title="Java" aria-label="Java">
@@ -341,9 +374,14 @@
           <span class="tech-name">PostgreSQL</span>
         </div>
       </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© <span id="current-year">2026</span> Vyakaranam Venkata Naga Sai Sri Krishna</p>
     </footer>
   </main>
-
-  <script src="script.js"></script>
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
